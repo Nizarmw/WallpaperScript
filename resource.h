@@ -1,0 +1,1 @@
+#define IDR_WALLPAPER 101
